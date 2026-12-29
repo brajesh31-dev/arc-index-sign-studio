@@ -1,0 +1,3 @@
+# Accessibility
+
+All editable fields have explicit labels and standard native keyboard behavior. The archive buttons apply presets and the form submit applies a draft. Undo/Reset are native buttons, not pointer-only gestures. A polite live status announces transaction results and the selected character receipt. The SVG has an accessible title; geometry and character selection are also exposed via ordinary text. Focus is visible in high contrast; narrow screens stack panels, and reduced-motion preference disables smooth scrolling and decorative motion. No keyboard trap or account is needed.
