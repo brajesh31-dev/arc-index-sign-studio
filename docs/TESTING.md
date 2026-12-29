@@ -1,0 +1,5 @@
+# Testing
+
+Run `npm test` with Node 24. The independent finite oracle checks 10,080 parameter combinations: 5 lengths × 4 radii × 6 starts × 7 sweeps × 4 spacing fractions × 3 alignments. It compares actual angular slots and Cartesian points using independently expressed trigonometry, circle distance and exact bounds; also checks normalization, blank state, no-op, bounded history and reset.
+
+The browser fixture uses pinned test-only Playwright and existing Chromium via CHROMIUM_PATH, with 1280/768/390/320 widths and both motion preferences. It tests native keyboard ranges and actual apply/touch, draft separation, SVG arc change, exact x and rotation, inspection and Undo/Reset, preset, zero characters, width overflow, error-free runtime and custom local 404. Hosted Pages verify precedes official deployment; CodeQL independently scans JS and Actions. Browser and deployed tests have not run at candidate preparation.
