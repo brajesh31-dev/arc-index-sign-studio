@@ -42,4 +42,4 @@ Use Node 24 with `npm test`, and serve `site` with a static HTTP server that sup
 
 ## Current verification boundary
 
-Independent in-memory model checks cover 10,080 settings plus transaction and invalid-input contracts. Actual hosted browser execution and live deployment are pending until passes are observed. No separate license, release or package registry availability is claimed.
+Independent in-memory model checks cover 10,080 settings plus transaction and invalid-input contracts. [Hosted native/browser verification and Pages deployment](https://github.com/brajesh31-dev/arc-index-sign-studio/actions/runs/52449919998) and [CodeQL](https://github.com/brajesh31-dev/arc-index-sign-studio/actions/runs/52449920039) succeeded on 29 December 2026. The [live workbench](https://brajesh31-dev.github.io/arc-index-sign-studio/) was independently exercised with real native ranges, draft Apply, matching SVG coordinates, individual slot inspection, Undo, blank label, Reset and a preset. See [the recorded verification](docs/TESTING.md). No separate license, release or package registry availability is claimed.
